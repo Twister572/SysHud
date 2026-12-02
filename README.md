@@ -41,7 +41,7 @@ FPS 165 | CPU 5% | RAM 11.9/16 GB
 
 ## Скачать
 
-Готовый `syshud.exe` лежит в [Releases](https://github.com/Twister572/syshud/releases).
+Готовый `syshud.exe` лежит в [Releases](https://github.com/Twister572/SysHud/releases).
 
 ## Быстрый старт
 
