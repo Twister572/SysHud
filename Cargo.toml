@@ -1,0 +1,15 @@
+[package]
+name = "syshud"
+version = "0.1.0"
+edition = "2021"
+description = "Системный оверлей FPS / CPU / RAM поверх всех окон, настройки в трее"
+
+[dependencies]
+
+# лёгкий релиз: без unwinding, со strip
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
